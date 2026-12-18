@@ -28,7 +28,7 @@ However, when you run `rb_funcall`, you are no longer in C where everything is
 straightforward. You can be left in muddy waters if the called function:
 1. Completely changes its definition
 during runtime
-2. Raises a call
+2. Raises when called
 
 Number 1 is the easiest one to catch. You'll likely end up with a segfault, and
 if your test suite is complete enough, you should catch that before publishing.
