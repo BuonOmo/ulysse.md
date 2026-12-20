@@ -26,6 +26,7 @@ of your library but only need to write a little C.
 
 However, when you run `rb_funcall`, you are no longer in C where everything is
 straightforward. You can be left in muddy waters if the called function:
+
 1. Completely changes its definition
 during runtime
 2. Raises when called
